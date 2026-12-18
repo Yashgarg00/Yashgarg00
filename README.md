@@ -1,140 +1,74 @@
-
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:9796f0,100:fbc7d4&height=200&section=header&text=Hi,%20I'm%20Yash!%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=Data%20Scientist%20|%20ML%20Enthusiast%20|%20Mathematics%20Graduate&descAlignY=50)
+# Hi, I'm Yash Garg
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=9796F0&center=true&vCenter=true&width=435&lines=Data+Science+Student;Deep+Learning+Enthusiast;Mathematics+Graduate;Big+Data+Explorer;Always+Learning!)](https://git.io/typing-svg)
+### Data Engineer | Python · SQL · PySpark · Azure
 
-<img src="https://raw.githubusercontent.com/gist/Prince-Shivaram/3ace2c813ca49546f3f5f20cd03a2d3e/raw/6058e76860d16ee29df949da3166b3653959318f/hello.gif" width="500"/>
+Building reliable data pipelines, scalable transformations and analytics-ready data platforms.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yash-001garg)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Yashkumargarg3@gmail.com)
 
 </div>
 
-## 🚀 Quick Overview
+## About Me
 
-```python
-class DataScientist:
-    def __init__(self):
-        self.name = "Yash Garg"
-        self.education = "Master's in Mathematics and Scientific Computing"
-        self.institution = "NIT Warngal"
-        self.background = "Bachelor's in Mathematics"
-        self.location = "India"
-        self.skills = ["Python", "Statistics", "Machine Learning"]
-        self.interests = ["Big Data", "Cloud Computing", "AI", "Industry Applications"]
-        self.current_focus = "Real World Application Of Machine Learning & Deep Learning"
-        
-    def say_hi(self):
-        print("🎯 Transforming data into insights with the power of mathematics!")
+- Data Engineer with internship experience at Quest Global (PeopleTech Group).
+- MSc in Mathematics and Scientific Computing, NIT Warangal.
+- Hands-on experience with batch and streaming data pipelines, data integration, relational modeling and data quality validation.
+- Interested in scalable data platforms, Spark performance optimization and AI-assisted data engineering.
 
-me = DataScientist()
-me.say_hi()
-```
+## Technical Skills
 
-<div align="center">
-  
-### 🤝 Connect with Me
-  
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Yashkumargarg3@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/yash-001garg)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashgarg00)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)]((https://www.kaggle.com/yashkumargarg))
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yashkumargarg/)
+| Domain | Technologies & concepts |
+| --- | --- |
+| Programming | Python, SQL, PySpark |
+| Data processing | Apache Spark, Spark SQL, Structured Streaming |
+| Cloud & platforms | Azure Data Factory, Azure Event Hubs, Databricks, Microsoft Fabric |
+| Databases | SQL Server, PostgreSQL, MySQL |
+| Data architecture | ETL/ELT, Lakehouse, Medallion Architecture, Data Warehousing, Dimensional Modeling |
+| Data reliability | Data validation, deduplication, checkpointing, pipeline monitoring |
+| Analytics & development | Power BI, Pandas, Git, GitHub |
 
-</div>
+## Featured Projects
 
-## 💻 Tech Stack
+### [AI-Powered Data Pipeline Investigator](https://github.com/Yashgarg00/AI-data-pipeline-investigator)
 
-<details>
-<summary>🔥 Programming & Data Science</summary>
+A PySpark-based pipeline investigation prototype that combines execution metrics, historical incident retrieval and AI-assisted diagnosis with validation and human-approved remediation.
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
-| **ML/DL** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) |
-| **Data Science** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+**Stack:** Python, PySpark, LangGraph, FAISS, Ollama, Streamlit
 
-</details>
+### [Real-Time Ride Booking Analytics Platform](https://github.com/Yashgarg00/Real-Time-Ride-Booking-Analytics-Platform)
 
-<details>
-<summary>🛠️ Tools & Platforms</summary>
+A streaming data engineering project exploring event ingestion, lookup enrichment and layered transformations for ride booking analytics.
 
-| Category | Technologies |
-|----------|-------------|
-| **Development** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-| **Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black) ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+**Stack:** Python, Azure Event Hubs, Azure Data Factory, Databricks, Spark Structured Streaming
 
-</details>
+### [Manufacturing Operations Database & Data Migration](https://github.com/Yashgarg00/Manufacturing-Operations-Database-Design-Data-Migration)
 
-## 📚 Education & Learning Journey
+A normalized SQL Server database with migration of 10,000+ records, data cleansing, integrity constraints and automated operational workflows.
 
-```mermaid
-timeline
-    title Academic & Professional Growth
-    2024 : Began Master's in Mathematics and Scientific Computing : NIT Warangal
-    2023 : Started Data Science & Programming Journey : Building foundation in coding & data analysis
-    2021 : Completed Bachelor's Degree in Mathematics : Strong foundation in mathematical concepts
-    2020 : Developed interest in Data & Statistics : Exploring applications of mathematics in data
-```
+**Stack:** SQL Server, T-SQL, ETL, relational modeling
 
-## 🏆 Achievements & Certifications
+### [E-commerce Sales Analysis](https://github.com/Yashgarg00/E_Commerce_Sales_Analysis)
 
-<div align="center">
-  
-[![trophy](https://github-profile-trophy.vercel.app/?username=Yashgarg00&theme=dracula&column=4&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+Data cleaning, transformation and interactive business reporting for e-commerce sales.
 
-</div>
+**Stack:** Python, Pandas, Power BI
 
-## 📊 GitHub Analytics
+## Currently Exploring
 
-<div align="center">
-  
-  <p>
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yashgarg00&show_icons=true&theme=buefy&hide_border=true"/>
-  </p>
+- Spark execution plans, partitioning, shuffle optimization and adaptive query execution
+- Incremental ingestion, streaming reliability and data quality engineering
+- Lakehouse architecture and analytics-ready data modeling
+- AI-assisted pipeline observability and failure investigation
 
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashgarg00&layout=compact&theme=buefy&hide_border=true"/>
+## Education & Certifications
 
-</div>
+- **MSc — Mathematics and Scientific Computing**, NIT Warangal
+- **NPTEL — Introduction to Machine Learning**, Silver, Top 2%
+- **HackerRank — SQL**, Gold badge
 
-## 🎯 Current Focus
+---
 
-- 🔭 Researching: ** Data Science  and its Applications in Real World**
-- 🌱 Learning: **Deep Learning frameworks **
-- 👯 Looking to collaborate on: **Industry-Level Data Science Projects**
-- 💬 Ask me about: **Mathematics, Statistics, Machine Learning, and Data Analysis**
-- 📫 How to reach me: **Connect with me on LinkedIn or drop an email!**
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%"/>
-</div>
-
-<div align="center">
-  
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:9796f0,100:fbc7d4&height=120&section=footer)
-
-<img src="https://komarev.com/ghpvc/?username=Yashgarg00&style=for-the-badge&color=9796f0" alt=""/>
-
-**"The beauty of mathematics lies in finding patterns in the chaos of data."**
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Open to early-career Data Engineering and Analytics Engineering opportunities.
